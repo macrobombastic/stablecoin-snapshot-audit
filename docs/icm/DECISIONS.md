@@ -59,3 +59,8 @@ The official reference confirms one credit per 250 returned quote assets in one 
 On 2026-12-21 UTC the owner requested a comparison with Canton and established crypto repositories before publication. Review six primary repositories' READMEs/root listings, including three browser-rendered README inspections; retain the [observations and exact source references](../research/repository-presentation-2026-12-21.md). Keep the existing single-tool folder structure, shorten the README and route detailed usage/methodology to dedicated guides. Use actual synthetic report/figure/slide previews, an original static social preview and factual Python/license badges. No borrowed protocol branding, claimed remote CI pass or named additional contributor.
 
 Diogo Campos is the sole named code author/maintainer in the license, package metadata, generated slide properties and CODEOWNERS. Publication still requires authentication for the intended account and remains the owner's action. Video production is explicitly stopped; static repository assets do not resume it.
+
+
+## Readable receipts without breaking scripts — 2026-12-21 UTC
+
+Use terminal-aware output instead of replacing JSON everywhere: existing pipelines retain machine-readable stdout, while terminal users see the completed artifact inventory, runtime and source-reported credits. Offer explicit --json/--human and --sample. Keep all checkmarks after atomic publication so a failed staged render cannot claim a written deliverable. Axis display changes do not round underlying observations. Product corrections were authorized by the owner after REVIEW-CLAUDE-v1; the v2 film still follows the separate storyboard gate.

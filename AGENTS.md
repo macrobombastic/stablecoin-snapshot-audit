@@ -1,6 +1,6 @@
 # Stablecoin Snapshot Audit — proposal entry
 
-Status: local implementation authorized by the owner on 2026-12-20 UTC, after review of the revision 2 proposal. The owner explicitly authorized public GitHub publication under macrobombastic on 2026-12-21 UTC. Publish only original code/themes and synthetic samples; keep credentials and live runs local. Video production is deferred.
+Status: local implementation authorized by the owner on 2026-12-20 UTC, after review of the revision 2 proposal. The owner explicitly authorized public GitHub publication under macrobombastic on 2026-12-21 UTC. Publish only original code/themes and synthetic samples; keep credentials and live runs local. The owner authorized local usability fixes after the launch-video review on 2026-12-21 UTC; see the patch sections in SPEC.md and ARCHITECTURE.md. Video production is maintained separately.
 
 | Task | Read |
 | --- | --- |

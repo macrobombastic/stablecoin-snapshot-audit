@@ -1,15 +1,15 @@
 {
   "generated_at_utc": "2026-12-21T00:10:17.562317Z",
   "mode": "synthetic fixture only",
-  "run_id": "fixture-20261220T235522Z-5008f7a5",
+  "run_id": "fixture-20261221T094630Z-5d9789fb",
   "layout": "Original report/slide captures plus an AI-edited social cover; generation details are recorded per output.",
-  "browser": "Chrome 159.0.8154.113",
+  "browser": "158.0.8127.107",
   "presentation_reader": "LibreOffice 26.8.3.1",
   "inputs": {
-    "examples/research-light/report.html": "9b0bf2127c2931fa1e881c0325f60088f34ac3eb2368eb2e22c3d6f6679b7f99",
-    "examples/research-light/snapshot.svg": "bc5422dff6febdf97d55f0ae5b3e53061963929d2ad50c18b251c3fd774e42c6",
-    "examples/research-light/presentation.pptx": "b651b2dd5d0863ea00c70852a69d702f55562703a2a53ed02cb6299bf9f760e3",
-    "examples/previews/research-light.png": "8de53a34a287c3e8626af8d7cf23bdd3034cb8889c4734bb2175427a799be8c6",
+    "examples/research-light/report.html": "2f91ce43476524848c17a424f6972d231cbf49a14a7f4ef6b76e7b15a05103d9",
+    "examples/research-light/snapshot.svg": "e9eb14f790bc9cb5fb9a101b6e3577486b80d4cd106916bdc4e676983548867d",
+    "examples/research-light/presentation.pptx": "70a4b30996f599aa0a9a488ec793678f24b38e605bf4e4afae3f1049aed84450",
+    "examples/previews/research-light.png": "a79c43a7198e582ead8b981ec9260caea5dc342d6fd66c480ba1e406f2f22834",
     "docs/assets/output-overview.html": "2baf59be6ea07e3ef87cba0a767b9b27f73562428e7ece6a33a82b1a34d1ccf0",
     "docs/assets/social-preview.html": "e380a9aa83edb0c7fcc5ef0441978ebcbdd07f98185659efabe6fd84a397e8a9",
     "docs/assets/social-preview-chart.svg": "b22f81aef97cea49bd3e1a6d39361360cdeacd0e9e85a47414aff1e3d262d945",
@@ -18,8 +18,8 @@
   },
   "outputs": {
     "output-overview.png": {
-      "sha256": "eff5c9887e61e728f8bd1768d7d8e52a33f718d8bff4697d585c771d079e7613",
-      "bytes": 253822,
+      "sha256": "f004171b64358aaaf3b96a6b67966a8e9d0f90648d4e975190289ef499045861",
+      "bytes": 251824,
       "dimensions": [
         1440,
         930
@@ -40,13 +40,13 @@
       "companion_html_is_pixel_identical": false
     },
     "slide-preview.png": {
-      "sha256": "86f6bbbf4e1404f890a9feae89fe10befcc6fe7ccb7cea56d3df710a09bb5677",
-      "bytes": 81423,
+      "sha256": "37944254502297d1f3a23620a99c31080edcccd4094b9ae257862aa8a9049db3",
+      "bytes": 81624,
       "dimensions": [
         1441,
         810
       ]
     }
   },
-  "updated_at_utc": "2026-12-21T00:38:12.259238Z"
+  "updated_at_utc": "2026-12-21T09:50:12.863681Z"
 }

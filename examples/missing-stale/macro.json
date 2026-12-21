@@ -14,15 +14,15 @@
   "observed_at_utc": null,
   "yield_pct_pa": "4.00",
   "retrieved_at_utc": null,
-  "input_loaded_at_utc": "2026-12-20T23:55:23.732053Z",
+  "input_loaded_at_utc": "2026-12-21T09:46:30.601532Z",
   "age_calendar_days": 3,
   "role": "Separate macro context; not stablecoin yield or a comparable realized return.",
   "quality_flags": [
     "macro_time_unknown"
   ],
   "quality_status": "complete",
-  "run_id": "fixture-20261220T235523Z-ee1ff669",
+  "run_id": "fixture-20261221T094630Z-34cae79a",
   "mode": "fixture",
   "data_kind": "synthetic",
-  "generated_at_utc": "2026-12-20T23:55:23.732304Z"
+  "generated_at_utc": "2026-12-21T09:46:30.601802Z"
 }

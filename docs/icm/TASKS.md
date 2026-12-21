@@ -44,3 +44,12 @@ Current owner instruction: publish the reviewed standalone repository under macr
 - [x] Verify the plugin connection identifies macrobombastic and the GitHub App is installed on that account. The separate GitHub CLI authorization is required for repository/release creation unavailable in the plugin.
 - [x] Publish the authorized standalone repository and v0.2.0 release; verify remote CI, fresh public checkout, sole-account attribution and all four release assets. See [publication](PUBLICATION.md).
 - [ ] Apply the prepared image as GitHub's Social preview through repository settings; available API/CLI commands do not expose this upload. README images are already public and verified.
+
+
+## Patch usability corrections — 2026-12-21 UTC
+
+- [x] Add terminal-readable receipts, explicit --json/--human, and keyless --sample alias while preserving piped JSON.
+- [x] Fix native PPTX tick bounds, spacing and formatting without rounding source observations.
+- [x] Add four CLI behavior tests and native-axis assertions; 41 product tests pass.
+- [x] Measure five real live processes and five offline sample processes; retain full receipts locally. No manual-workflow baseline has been executed.
+- [x] Verify rendered native slides and regenerate public synthetic examples and repository previews. A separate visual review found no long-decimal ticks, overlaps or lost missing/zero distinctions.

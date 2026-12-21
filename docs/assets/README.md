@@ -1,6 +1,6 @@
 # Repository visual assets
 
-These are static repository/documentation assets. Video production remains stopped. No external branding, simulated application capability or live market capture is included.
+These are static repository/documentation assets. Video production is maintained separately from these repository assets. No external branding, simulated application capability or live market capture is included.
 
 | Asset | Purpose | Source |
 | --- | --- | --- |

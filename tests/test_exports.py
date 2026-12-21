@@ -55,6 +55,12 @@ class ExportTests(unittest.TestCase):
                 charts = [shape.chart for slide in slides.slides for shape in slide.shapes if shape.has_chart]
                 self.assertEqual(len(charts), 1)
                 self.assertEqual(tuple(charts[0].series[0].values), (2.0, -2.0, -10.0))
+                axis = charts[0].value_axis
+                self.assertEqual(axis.tick_labels.number_format, "0;-0;0")
+                self.assertFalse(axis.tick_labels.number_format_is_linked)
+                self.assertEqual(axis.minimum_scale, -axis.maximum_scale)
+                self.assertGreaterEqual(axis.maximum_scale, 10)
+                self.assertEqual(axis.maximum_scale % axis.major_unit, 0)
                 self.assertTrue(any(shape.has_table for slide in slides.slides for shape in slide.shapes))
                 self.assertIn("Analyst input", " ".join(shape.text for slide in slides.slides for shape in slide.shapes if shape.has_text_frame))
                 for artifact in ("snapshot.json", "macro.json", "findings.json", "quality.json", "manifest.json"):

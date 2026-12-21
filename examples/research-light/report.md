@@ -4,9 +4,9 @@
 
 Question: What do these USD-referenced assets show at this snapshot, and what needs checking before reuse?
 
-Run: `fixture-20261220T235522Z-5008f7a5`  
+Run: `fixture-20261221T094630Z-5d9789fb`  
 Evaluated: 2026-01-05T12:00:00Z  
-Generated: 2026-12-20T23:55:22.971342Z
+Generated: 2026-12-21T09:46:30.036300Z
 
 ## What the checked observations show
 
@@ -79,7 +79,7 @@ Signed price deviation = (price_usd / 1 - 1) × 10,000. Missing/invalid values r
 - [U.S. Treasury daily interest-rate feed](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed)
 - [Data CSV](snapshot.csv), [data JSON](snapshot.json), [claim lineage](findings.json), [quality rules/issues](quality.json), [run manifest](manifest.json).
 
-Tool version: 0.2.0; source revision: `sha256:2655f8ed63d3c877d5e25db4222d1b024143d8267cce89c40c8bc953e0b7c7fb`.
+Tool version: 0.2.1; source revision: `sha256:20db4e46fcfd98d8ce5ba6d7838fe3f2bdfe5b25986627d9c23e445127a5014d`.
 
 ```bash
 python run.py --mode fixture --symbols USDT,USDC,DAI,USDe,RLUSD,PYUSD,USDG,FDUSD,USDD,USD1 --scenario baseline --theme research-light --stale-seconds 300 --macro-stale-days 7 --output out/reproduction

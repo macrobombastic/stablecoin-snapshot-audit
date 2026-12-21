@@ -21,7 +21,7 @@ uv run --frozen python run.py --mode fixture --scenario missing-stale --output o
 
 Themes are `research-light` and `print-mono`. The partial scenario writes its output and deliberately exits **2**. It contains an old USDT quote, absent USDC and missing Dai price, while zero Dai volume remains zero. Existing output directories are never overwritten; choose another path when repeating a named run.
 
-CLI stdout is a JSON summary. Exit **0** means complete under the declared data rules, **2** means partial output with visible issues, and **1** means fatal failure with no published complete pack. These are data checks, not investment-risk grades. Inspect `quality.json` and source receipts in `manifest.json`.
+CLI stdout is a readable summary in a terminal and a JSON receipt when piped. `--human` and `--json` select a format explicitly. `--sample` runs the offline synthetic example and cannot be combined with `--mode live`. The sample reports zero actual API credits; live receipts retain the provider-reported credit count, including zero or unknown. File checkmarks describe an already published pack, not simulated progress. Exit **0** means complete under the declared data rules, **2** means partial output with visible issues, and **1** means fatal failure with no published complete pack. These are data checks, not investment-risk grades. Inspect `quality.json` and source receipts in `manifest.json`.
 
 Use `uv run --frozen python run.py --help` for freshness limits, the environment-file path and other options. Quote freshness defaults to 300 seconds, future-time tolerance to 60 seconds and macro freshness to seven calendar days.
 

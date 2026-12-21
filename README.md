@@ -28,10 +28,12 @@ The existing [terminal recording](docs/demo/terminal-demo.cast) runs the fixture
 git clone https://github.com/macrobombastic/stablecoin-snapshot-audit.git
 cd stablecoin-snapshot-audit
 uv sync --frozen --python 3.11
-uv run --frozen python run.py --mode fixture --open
+uv run --frozen python run.py --sample --open
 ```
 
-This opens `report.html` from a new folder under `out/`. No API key or account is needed for fixture mode. Open the report's export links to reuse the slides, article draft and data.
+This opens `report.html` from a new folder under `out/`. No API key or account is needed for the sample (`--sample` is an alias for `--mode fixture`). Open the report's export links to reuse the slides, article draft and data.
+
+A terminal shows a readable summary of the files, elapsed time and reported credits. For scripts, use `--json`; piped output stays JSON by default. Force readable output with `--human`.
 
 Choose a subset instead of the default ten assets:
 
@@ -48,7 +50,7 @@ cp .env.example .env
 uv run --frozen python run.py --mode live --open
 ```
 
-Live mode uses one CoinMarketCap API v3 quote batch in USD for the selected IDs, plus a separate free U.S. Treasury request. One through ten assets use **one credit per successful quote request** under the documented allowance; a bounded retry can consume another. Basic or higher access is documented; actual key access can differ. See the [official endpoint reference](https://coinmarketcap.com/api/documentation/pro-api-reference/cryptocurrency/).
+Live mode uses one CoinMarketCap API v3 quote batch in USD for the selected IDs, plus a separate free U.S. Treasury request. One through ten assets fit within **one credit per quote request** under the documented allowance; actual receipts can report zero, and a bounded retry can consume another. Basic or higher access is documented; actual key access can differ. See the [official endpoint reference](https://coinmarketcap.com/api/documentation/pro-api-reference/cryptocurrency/).
 
 [Usage guide](docs/USAGE.md): themes, missing/stale fixture, commentary, exit codes, macOS launchers, Windows CLI and installation without uv. Never put a real key in commands, screenshots, issues or commits.
 

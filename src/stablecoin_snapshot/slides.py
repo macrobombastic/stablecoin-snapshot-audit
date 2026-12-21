@@ -1,6 +1,7 @@
 """Five editable slides using native PowerPoint objects and embedded chart data."""
 
 from decimal import Decimal
+import math
 import textwrap
 
 from pptx import Presentation
@@ -131,14 +132,24 @@ def render_slides(pack, path):
     chart = slide.shapes.add_chart(XL_CHART_TYPE.BAR_CLUSTERED, Inches(.65), Inches(1.7), Inches(7.6), Inches(4.4), chart_data).chart
     chart.has_legend = False
     chart.has_title = False
-    chart.value_axis.minimum_scale = -max([abs(value) for value in values if value is not None] + [4]) * 1.5
-    chart.value_axis.maximum_scale = -chart.value_axis.minimum_scale
+    extent = max([abs(value) for value in values if value is not None] + [4]) * 1.5
+    # Use a symmetric, whole-basis-point tick grid; raw observations stay unchanged.
+    desired_step = extent / 3
+    magnitude = 10 ** math.floor(math.log10(desired_step))
+    step = next(candidate * magnitude for candidate in (1, 2, 5, 10)
+                if candidate * magnitude >= desired_step)
+    limit = math.ceil(extent / step) * step
+    chart.value_axis.minimum_scale = -limit
+    chart.value_axis.maximum_scale = limit
+    chart.value_axis.major_unit = step
     chart.value_axis.has_major_gridlines = True
     chart.value_axis.major_tick_mark = XL_TICK_MARK.NONE
     chart.category_axis.major_tick_mark = XL_TICK_MARK.NONE
     chart.category_axis.tick_label_position = XL_TICK_LABEL_POSITION.LOW
     chart.category_axis.tick_labels.font.size = Pt(12 if dense else 15)
     chart.value_axis.tick_labels.font.size = Pt(12)
+    chart.value_axis.tick_labels.number_format = "0;-0;0"
+    chart.value_axis.tick_labels.number_format_is_linked = False
     series = chart.series[0]
     # Explicit negative fill and numeric sections preserve signed bars/labels in
     # the tested LibreOffice import path as well as native PowerPoint data.

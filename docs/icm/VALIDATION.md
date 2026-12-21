@@ -38,3 +38,10 @@ New live generation requires Python setup and a suitable key. Actual bank deploy
 After the sole-author metadata update and repository-presentation review, the 37 product tests and 13 workspace tests passed again. A new ten-asset fixture produced twelve artifacts in 0.389 seconds, with matching manifest fingerprints, CSV/JSON quantities and native chart values. The code/source fingerprint and current public examples are recorded separately in [repository review checks](REPOSITORY_REVIEW.json); the earlier live receipt above remains tied to its original source revision and is not described as a new live request.
 
 Static previews were captured from the current synthetic report/figure and the baseline PPTX rendered through LibreOffice. The 1280 × 640 social preview is below 1 MB. Original layout sources and input/output fingerprints are retained under docs/assets/. No product video was rendered. GitHub account authorization, remote CI, repository creation and social-preview upload are separate from these local checks.
+
+
+## Usability patch validation — 2026-12-21 UTC
+
+The terminal-aware receipt, explicit --json/--human, --sample alias and clean native axis ticks pass 41 offline tests. All three regenerated synthetic packs and the separate live filming pack pass manifest, exact CSV/JSON and native-chart consistency checks. LibreOffice renderings of baseline, partial and live chart slides contain no raw long-decimal ticks; signed bars, missing gaps and true zero remain distinct. A separate read-only visual review confirmed these observations. Full-slide readability is not proof of phone-scale film readability.
+
+[Generation measurements](../MEASUREMENTS.md) distinguish five live processes, five samples and the separate filming run. There is no measured manual-workflow baseline or customer time-savings claim.

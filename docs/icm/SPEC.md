@@ -56,3 +56,8 @@ The first article/demonstration follows question → coverage → analysis → h
 ## Approval
 
 The owner explicitly gave green light for full local implementation after the revision 2 specification/architecture and template proposal were presented. The owner is unavailable and requested no questions. Continue implementation, local verification and reviewable deliverables autonomously. The supplied key is local-only; no external publication, outreach or paid service is implied. Execution evidence and remaining limits are in [validation](VALIDATION.md).
+
+
+## Patch usability corrections — 2026-12-21 UTC
+
+The owner authorized the three existing-product corrections after the video review: a readable CLI receipt, --sample alias, and rounded native chart ticks. This changes presentation and access ergonomics; it does not add a source or analysis method. Automated JSON consumers remain compatible: piped stdout defaults to JSON, with explicit --json; terminal users get a human summary, with explicit --human. The sample never reads credentials or makes requests. No human time-savings claim is introduced.

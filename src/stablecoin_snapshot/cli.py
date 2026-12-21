@@ -17,7 +17,13 @@ from .universe import select_assets
 
 def parser():
     value = argparse.ArgumentParser(description="Create a dated stablecoin research pack with a report, editable slides and data exports.")
-    value.add_argument("--mode", choices=("fixture", "live"), default="fixture")
+    mode = value.add_mutually_exclusive_group()
+    mode.add_argument("--mode", choices=("fixture", "live"), default="fixture")
+    mode.add_argument("--sample", action="store_const", const="fixture", dest="mode",
+                      default=argparse.SUPPRESS, help="Run the offline synthetic sample without an API key.")
+    display = value.add_mutually_exclusive_group()
+    display.add_argument("--json", action="store_true", help="Print a machine-readable run receipt (also the default when piped).")
+    display.add_argument("--human", action="store_true", help="Print a readable artifact summary (also the default in a terminal).")
     value.add_argument("--symbols", nargs="+", help="Select reviewed symbols, comma- or space-separated; defaults to all ten.")
     value.add_argument("--list-assets", action="store_true", help="List reviewed asset identities offline and exit.")
     value.add_argument("--scenario", choices=("baseline", "missing-stale"), default="baseline")
@@ -31,13 +37,44 @@ def parser():
     return value
 
 
+def human_summary(result, artifacts):
+    """Describe a published pack, without pretending staged writes were live progress."""
+    sample = result["mode"] == "fixture"
+    label = "Sample pack" if sample else "Live research pack"
+    state = "ready" if result["status"] == "complete" else "ready with data warnings"
+    print(f"{label} {state}" + (" · synthetic data" if sample else ""))
+    print()
+    try:
+        "✓".encode(getattr(sys.stdout, "encoding", None) or "utf-8")
+        check = "✓"
+    except UnicodeEncodeError:
+        check = "[ok]"
+    for name in artifacts:
+        print(f"  {check} {name}")
+    print()
+    print(f"{result['asset_count']} assets · {result['artifact_count']} files · {result['elapsed_seconds']:.3f} s")
+    if sample:
+        print("API credits: 0 · offline sample, no network requests")
+    elif result["reported_api_credits"] is None:
+        print("CoinMarketCap API credits: not reported by the provider")
+    else:
+        print(f"CoinMarketCap API reported credits: {result['reported_api_credits']}")
+    if result["warnings"]:
+        print(f"Data warnings: {result['warnings']} · review quality.json before reuse")
+    print(f"Open: {result['report']}")
+
+
 def main(argv=None):
     args = parser().parse_args(argv)
     started = time.monotonic()
     try:
         assets = select_assets(args.symbols)
         if args.list_assets:
-            print(json.dumps({"assets": [{"coinmarketcap_id": asset_id, "symbol": symbol, "name": name} for asset_id, symbol, name in assets]}))
+            if args.human or (not args.json and sys.stdout.isatty()):
+                for asset_id, symbol, name in assets:
+                    print(f"{symbol:<7} {asset_id:<7} {name}")
+            else:
+                print(json.dumps({"assets": [{"coinmarketcap_id": asset_id, "symbol": symbol, "name": name} for asset_id, symbol, name in assets]}))
             return 0
         rules = Rules(stale_seconds=args.stale_seconds, macro_stale_days=args.macro_stale_days)
         if args.mode == "live" and args.scenario != "baseline":
@@ -76,9 +113,15 @@ def main(argv=None):
                   "data_kind": pack["metadata"]["data_kind"], "run_id": pack["metadata"]["run_id"], "asset_count": len(assets),
                   "report": str(display_output / "report.html"), "output_directory": str(display_output),
                   "artifact_count": len(list(output.iterdir())),
+                  "reported_api_credits": 0 if args.mode == "fixture" else pack["manifest"]["coinmarketcap"]["credit_count"],
                   "warnings": pack["quality"]["warning_count"],
                   "elapsed_seconds": round(time.monotonic() - started, 3), "exit_code": exit_code}
-        print(json.dumps(result))
+        if args.human or (not args.json and sys.stdout.isatty()):
+            primary = ("report.html", "presentation.pptx", "snapshot.png", "snapshot.svg", "snapshot.csv", "snapshot.json")
+            remaining = sorted(item.name for item in output.iterdir() if item.name not in primary)
+            human_summary(result, [*primary, *remaining])
+        else:
+            print(json.dumps(result))
         if args.open:
             webbrowser.open((output / "report.html").as_uri())
         return exit_code
