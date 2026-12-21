@@ -1,0 +1,203 @@
+{
+  "status": "pass",
+  "version": "0.2.0",
+  "checked_at_utc": "2026-12-20T20:01:43.676748Z",
+  "source_revision": "sha256:f9fce60c2b0407c32aaff5af94edf3f9658f0f7bd004f158b3b0a4189a6ea0e5",
+  "previous_validation": "VALIDATION-v0.1.0.json",
+  "product_tests": {
+    "count": 37,
+    "status": "pass",
+    "elapsed_seconds": 1.225,
+    "network": "offline"
+  },
+  "universe": {
+    "default_assets": 10,
+    "selected_symbols": [
+      "USDT",
+      "USDC",
+      "DAI",
+      "USDe",
+      "RLUSD",
+      "PYUSD",
+      "USDG",
+      "FDUSD",
+      "USDD",
+      "USD1"
+    ],
+    "subset_sizes_tested": [
+      1,
+      4,
+      8,
+      10
+    ],
+    "input_forms": "comma- or space-separated; case-insensitive; requested order retained",
+    "ids_verified_with": "CoinMarketCap API /v1/cryptocurrency/map",
+    "ambiguous_tickers_resolved_locally": true,
+    "per_run_discovery_requests": 0
+  },
+  "live": {
+    "status": "complete",
+    "run_id": "live-20261220T195815Z-8da00cc8",
+    "output_directory": "out/ten-asset-live",
+    "asset_count": 10,
+    "reported_credit_count": 1,
+    "quote_attempts": 1,
+    "elapsed_seconds": 1.398,
+    "account_plan": "not_inferred",
+    "sources": [
+      {
+        "source": "CoinMarketCap API",
+        "endpoint": "https://pro-api.coinmarketcap.com/v3/cryptocurrency/quotes/latest",
+        "retrieved_at_utc": "2026-12-20T19:58:15.525814Z",
+        "input_loaded_at_utc": "2026-12-20T19:58:15.525814Z",
+        "response_sha256": "e58a7e9daaa20042aa4b41a7f90496636d5d4ce536ef2577504482797d9794a6",
+        "http_status": 200,
+        "attempts": 1,
+        "query_parameters": {
+          "id": "825,3408,4943,29470,34387,27772,33793,26081,19891,36148",
+          "convert": "USD"
+        }
+      },
+      {
+        "source": "U.S. Treasury",
+        "endpoint": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+        "retrieved_at_utc": "2026-12-20T19:58:15.947182Z",
+        "input_loaded_at_utc": "2026-12-20T19:58:15.947182Z",
+        "response_sha256": "05e44a339ab8144002fe6830a92a74c064b850165defd0403ed2830d1d4ed413",
+        "http_status": 200,
+        "attempts": 1,
+        "query_parameters": {
+          "data": "daily_treasury_bill_rates",
+          "field_tdr_date_value_month": "202612"
+        }
+      }
+    ],
+    "query_parameters": {
+      "CoinMarketCap API": {
+        "id": "825,3408,4943,29470,34387,27772,33793,26081,19891,36148",
+        "convert": "USD"
+      },
+      "U.S. Treasury": {
+        "requests": [
+          {
+            "data": "daily_treasury_bill_rates",
+            "field_tdr_date_value_month": "202612"
+          }
+        ],
+        "policy": "Current month and at most one previous-month fallback"
+      }
+    }
+  },
+  "credit_rule": {
+    "assets_per_credit": 250,
+    "quote_currency_count": 1,
+    "source": "https://coinmarketcap.com/api/documentation/pro-api-reference/cryptocurrency/"
+  },
+  "fixture_examples": [
+    {
+      "scenario": "baseline",
+      "theme": "research-light",
+      "status": "complete",
+      "elapsed_seconds": 0.32,
+      "run_id": "fixture-20261220T195816Z-0fb961b2"
+    },
+    {
+      "scenario": "baseline",
+      "theme": "print-mono",
+      "status": "complete",
+      "elapsed_seconds": 0.15,
+      "run_id": "fixture-20261220T195816Z-f796936b"
+    },
+    {
+      "scenario": "missing-stale",
+      "theme": "research-light",
+      "status": "partial",
+      "elapsed_seconds": 0.146,
+      "run_id": "fixture-20261220T195816Z-d01734df"
+    }
+  ],
+  "presentation_reader": {
+    "application": "LibreOffice",
+    "version": "26.8.3.1",
+    "slides": 5,
+    "ten_rows_visible": true,
+    "ten_chart_categories_visible": true,
+    "negative_signs_rendered": true,
+    "microsoft_powerpoint_ui": "not_tested"
+  },
+  "repository_hygiene": {
+    "launchers": "scripts/*.command",
+    "windows_cmd_launchers": "removed",
+    "out_dist_archives_env": "git check-ignore verified in isolated temporary repository",
+    "project_git_initialized": false,
+    "publication": "not performed"
+  },
+  "limitations": [
+    "Curated selection, not an automatic market-cap ranking.",
+    "Different stabilization mechanisms are not assumed equivalent.",
+    "Actual account plan, distribution rights, Windows runtime and Microsoft PowerPoint UI not validated.",
+    "Customer adoption and time savings remain unvalidated."
+  ],
+  "browser": {
+    "status": "pass",
+    "browser": "Chrome 159.0.8154.113",
+    "checks": [
+      {
+        "scenario": "research-light",
+        "rows": 10,
+        "page_errors": [],
+        "remote_requests": 0,
+        "missing_exports": [],
+        "desktop_body_overflow": false,
+        "mobile_body_overflow": false
+      },
+      {
+        "scenario": "print-mono",
+        "rows": 10,
+        "page_errors": [],
+        "remote_requests": 0,
+        "missing_exports": [],
+        "desktop_body_overflow": false,
+        "mobile_body_overflow": false
+      },
+      {
+        "scenario": "missing-stale",
+        "rows": 10,
+        "page_errors": [],
+        "remote_requests": 0,
+        "missing_exports": [],
+        "desktop_body_overflow": false,
+        "mobile_body_overflow": false
+      }
+    ]
+  },
+  "foundation_tests": {
+    "count": 13,
+    "status": "pass"
+  },
+  "artifact_consistency": {
+    "live_ten": "pass",
+    "fixture_ten": "pass",
+    "degraded_ten": "pass"
+  },
+  "privacy_scan": {
+    "status": "pass",
+    "public_files_scanned": 109,
+    "key_file_mode": "0600",
+    "credential_matches": 0,
+    "private_release_paths": 0
+  },
+  "packaging": {
+    "version": "0.2.0",
+    "wheel_subset": "pass",
+    "selected_symbols": [
+      "RLUSD",
+      "PYUSD",
+      "USDG",
+      "USDe"
+    ],
+    "source_revision_matches": true,
+    "built_archives": "ignored dist/; intended as GitHub Releases assets",
+    "external_release": false
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "status": "pass",
+  "checked_at_utc": "2026-12-21T00:10:17.562317Z",
+  "version": "0.2.0",
+  "source_revision": "sha256:2655f8ed63d3c877d5e25db4222d1b024143d8267cce89c40c8bc953e0b7c7fb",
+  "scope": "Local repository documentation, sole-owner metadata and offline regression; no new live request or external publication.",
+  "reference_review": {
+    "repositories": 6,
+    "browser_rendered_readmes": 3,
+    "pinned_readme_blob_matches": 6,
+    "evidence": "../research/repository-presentation-evidence.csv"
+  },
+  "tests": {
+    "product": 37,
+    "foundation": 13,
+    "network": "offline"
+  },
+  "fixture_smoke": {
+    "run_id": "fixture-20261221T000921Z-0a6c3cf9",
+    "asset_count": 10,
+    "artifacts": 12,
+    "elapsed_seconds": 0.389,
+    "fingerprints_csv_json_native_chart": "pass"
+  },
+  "public_examples": {
+    "research-light": {
+      "status": "pass",
+      "run_id": "fixture-20261220T235522Z-5008f7a5",
+      "artifact_count": 12,
+      "fingerprints": "verified",
+      "csv_json": "consistent",
+      "native_chart": "consistent"
+    },
+    "print-mono": {
+      "status": "pass",
+      "run_id": "fixture-20261220T235523Z-e1064706",
+      "artifact_count": 12,
+      "fingerprints": "verified",
+      "csv_json": "consistent",
+      "native_chart": "consistent"
+    },
+    "missing-stale": {
+      "status": "pass",
+      "run_id": "fixture-20261220T235523Z-ee1ff669",
+      "artifact_count": 12,
+      "fingerprints": "verified",
+      "csv_json": "consistent",
+      "native_chart": "consistent"
+    }
+  },
+  "pptx_authorship": {
+    "research-light": {
+      "creator": "Diogo Campos",
+      "last_modified_by": "Diogo Campos"
+    },
+    "print-mono": {
+      "creator": "Diogo Campos",
+      "last_modified_by": "Diogo Campos"
+    },
+    "missing-stale": {
+      "creator": "Diogo Campos",
+      "last_modified_by": "Diogo Campos"
+    }
+  },
+  "readme": {
+    "previous_word_count": 1296,
+    "current_word_count": 857,
+    "static_fact_badges": [
+      "Python requirement",
+      "MIT code license"
+    ],
+    "remote_ci_badge": false
+  },
+  "visual_assets": {
+    "output-overview.png": {
+      "sha256": "eff5c9887e61e728f8bd1768d7d8e52a33f718d8bff4697d585c771d079e7613",
+      "bytes": 253822,
+      "dimensions": [
+        1440,
+        930
+      ]
+    },
+    "social-preview.png": {
+      "sha256": "aba4c91472fda5ca7360810dda34fb184cc63f583d785b02229fd9188dde233f",
+      "bytes": 74463,
+      "dimensions": [
+        1280,
+        640
+      ]
+    },
+    "slide-preview.png": {
+      "sha256": "86f6bbbf4e1404f890a9feae89fe10befcc6fe7ccb7cea56d3df710a09bb5677",
+      "bytes": 81423,
+      "dimensions": [
+        1441,
+        810
+      ]
+    }
+  },
+  "privacy": {
+    "public_files_scanned": 131,
+    "exact_credential_matches": 0,
+    "private_absolute_paths": 0,
+    "env_permissions": "0o600"
+  },
+  "publication": {
+    "performed": false,
+    "intended_account_authenticated": true,
+    "account_selection_status": "Selected plugin connection verified as macrobombastic; repository/release creation uses a separate owner-authorized GitHub CLI login.",
+    "remote_ci": "not_run",
+    "social_preview_uploaded": false,
+    "video_production": "stopped"
+  }
+}

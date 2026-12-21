@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.pptx binary
+
+# Keep generated evidence bytes identical to their manifest fingerprints.
+examples/** -text
+*.csv -text whitespace=cr-at-eol
+
+# Matplotlib XML formatting and Markdown hard line breaks are intentional.
+examples/**/*.svg whitespace=-blank-at-eol
+examples/**/*.md whitespace=-blank-at-eol

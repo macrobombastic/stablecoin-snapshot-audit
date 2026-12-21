@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.1.0",
+  "methodology_version": "1.1.0",
+  "template_version": "1.1.0",
+  "tool_version": "0.2.0",
+  "run_id": "fixture-20261220T235523Z-ee1ff669",
+  "mode": "fixture",
+  "data_kind": "synthetic",
+  "draft_status": "draft",
+  "generated_at_utc": "2026-12-20T23:55:23.732304Z",
+  "evaluation_as_of_utc": "2026-01-05T12:00:00Z",
+  "scenario": "missing-stale",
+  "theme": "research-light",
+  "question": "What do these USD-referenced assets show at this snapshot, and what needs checking before reuse?",
+  "selected_symbols": [
+    "USDT",
+    "USDC",
+    "DAI",
+    "USDe",
+    "RLUSD",
+    "PYUSD",
+    "USDG",
+    "FDUSD",
+    "USDD",
+    "USD1"
+  ],
+  "status": "partial",
+  "warning_count": 4,
+  "issues": [
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 825,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 825,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "stale",
+      "field": "quote_observed_at_utc",
+      "asset_id": 825,
+      "severity": "warning",
+      "message": "USDT: the quote exceeds the configured freshness limit."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 3408,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 3408,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "missing_asset",
+      "field": "record",
+      "asset_id": 3408,
+      "severity": "warning",
+      "message": "USDC was requested but not returned."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 4943,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 4943,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "missing_value",
+      "field": "price_usd",
+      "asset_id": 4943,
+      "severity": "warning",
+      "message": "DAI: price_usd is unavailable or invalid; it is not zero-filled."
+    },
+    {
+      "code": "missing_value",
+      "field": "market_cap_usd",
+      "asset_id": 4943,
+      "severity": "warning",
+      "message": "DAI: market_cap_usd is unavailable or invalid; it is not zero-filled."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 29470,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 29470,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 34387,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 34387,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 27772,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 27772,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 33793,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 33793,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 26081,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 26081,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 19891,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 19891,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "synthetic_fixture",
+      "field": "record",
+      "asset_id": 36148,
+      "severity": "info",
+      "message": "Independently authored synthetic demonstration data."
+    },
+    {
+      "code": "supply_time_unknown",
+      "field": "circulating_supply_observed_at_utc",
+      "asset_id": 36148,
+      "severity": "info",
+      "message": "An independent circulating-supply observation time is not supplied."
+    },
+    {
+      "code": "macro_time_unknown",
+      "field": "macro.observed_at_utc",
+      "asset_id": null,
+      "severity": "info",
+      "message": "Treasury supplies a calendar date, not an exact UTC observation/publication time."
+    }
+  ],
+  "rules": {
+    "stale_seconds": 300,
+    "future_tolerance_seconds": 60,
+    "macro_stale_days": 7
+  },
+  "interpretation": "Data usability checks only; not an investment-risk or reserve-health grade."
+}

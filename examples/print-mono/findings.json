@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1.0",
+  "methodology_version": "1.1.0",
+  "template_version": "1.1.0",
+  "tool_version": "0.2.0",
+  "run_id": "fixture-20261220T235523Z-e1064706",
+  "mode": "fixture",
+  "data_kind": "synthetic",
+  "draft_status": "draft",
+  "generated_at_utc": "2026-12-20T23:55:23.569627Z",
+  "evaluation_as_of_utc": "2026-01-05T12:00:00Z",
+  "scenario": "baseline",
+  "theme": "print-mono",
+  "question": "What do these USD-referenced assets show at this snapshot, and what needs checking before reuse?",
+  "selected_symbols": [
+    "USDT",
+    "USDC",
+    "DAI",
+    "USDe",
+    "RLUSD",
+    "PYUSD",
+    "USDG",
+    "FDUSD",
+    "USDD",
+    "USD1"
+  ],
+  "claims": [
+    {
+      "claim_id": "F-825",
+      "type": "descriptive_observation",
+      "text": "USDT was quoted at USD 1.000200 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was 2.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 825,
+      "input_fields": [
+        "snapshot.json#/records/0/price_usd",
+        "snapshot.json#/records/0/quote_observed_at_utc",
+        "snapshot.json#/records/0/peg_deviation_bps",
+        "snapshot.json#/records/0/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-3408",
+      "type": "descriptive_observation",
+      "text": "USDC was quoted at USD 0.999800 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was -2.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 3408,
+      "input_fields": [
+        "snapshot.json#/records/1/price_usd",
+        "snapshot.json#/records/1/quote_observed_at_utc",
+        "snapshot.json#/records/1/peg_deviation_bps",
+        "snapshot.json#/records/1/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-4943",
+      "type": "descriptive_observation",
+      "text": "DAI was quoted at USD 0.999000 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was -10.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 4943,
+      "input_fields": [
+        "snapshot.json#/records/2/price_usd",
+        "snapshot.json#/records/2/quote_observed_at_utc",
+        "snapshot.json#/records/2/peg_deviation_bps",
+        "snapshot.json#/records/2/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-29470",
+      "type": "descriptive_observation",
+      "text": "USDe was quoted at USD 1.000100 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was 1.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 29470,
+      "input_fields": [
+        "snapshot.json#/records/3/price_usd",
+        "snapshot.json#/records/3/quote_observed_at_utc",
+        "snapshot.json#/records/3/peg_deviation_bps",
+        "snapshot.json#/records/3/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-34387",
+      "type": "descriptive_observation",
+      "text": "RLUSD was quoted at USD 0.999900 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was -1.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 34387,
+      "input_fields": [
+        "snapshot.json#/records/4/price_usd",
+        "snapshot.json#/records/4/quote_observed_at_utc",
+        "snapshot.json#/records/4/peg_deviation_bps",
+        "snapshot.json#/records/4/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-27772",
+      "type": "descriptive_observation",
+      "text": "PYUSD was quoted at USD 1.000000 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was 0.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 27772,
+      "input_fields": [
+        "snapshot.json#/records/5/price_usd",
+        "snapshot.json#/records/5/quote_observed_at_utc",
+        "snapshot.json#/records/5/peg_deviation_bps",
+        "snapshot.json#/records/5/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-33793",
+      "type": "descriptive_observation",
+      "text": "USDG was quoted at USD 0.999700 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was -3.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 33793,
+      "input_fields": [
+        "snapshot.json#/records/6/price_usd",
+        "snapshot.json#/records/6/quote_observed_at_utc",
+        "snapshot.json#/records/6/peg_deviation_bps",
+        "snapshot.json#/records/6/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-26081",
+      "type": "descriptive_observation",
+      "text": "FDUSD was quoted at USD 1.000300 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was 3.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 26081,
+      "input_fields": [
+        "snapshot.json#/records/7/price_usd",
+        "snapshot.json#/records/7/quote_observed_at_utc",
+        "snapshot.json#/records/7/peg_deviation_bps",
+        "snapshot.json#/records/7/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-19891",
+      "type": "descriptive_observation",
+      "text": "USDD was quoted at USD 0.999600 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was -4.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 19891,
+      "input_fields": [
+        "snapshot.json#/records/8/price_usd",
+        "snapshot.json#/records/8/quote_observed_at_utc",
+        "snapshot.json#/records/8/peg_deviation_bps",
+        "snapshot.json#/records/8/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-36148",
+      "type": "descriptive_observation",
+      "text": "USD1 was quoted at USD 1.000400 per token at 2026-01-05T11:59:55Z; its signed deviation from the USD 1 reference was 4.00 basis points.",
+      "source": "CoinMarketCap API",
+      "asset_id": 36148,
+      "input_fields": [
+        "snapshot.json#/records/9/price_usd",
+        "snapshot.json#/records/9/quote_observed_at_utc",
+        "snapshot.json#/records/9/peg_deviation_bps",
+        "snapshot.json#/records/9/reference_peg_usd"
+      ],
+      "calculation": "(price_usd / reference_peg_usd - 1) * 10000"
+    },
+    {
+      "claim_id": "F-TREASURY",
+      "type": "separate_macro_context",
+      "text": "The separate U.S. Treasury 13-week bill coupon-equivalent quote was 4.00% per year on 2026-01-02. This is not stablecoin yield.",
+      "source": "U.S. Treasury",
+      "asset_id": null,
+      "input_fields": [
+        "macro.json#/yield_pct_pa",
+        "macro.json#/observation_date"
+      ]
+    }
+  ],
+  "analyst_interpretation": null,
+  "interpretation_status": "author_input_required",
+  "limitations": [
+    "The selected universe is not complete stablecoin-market coverage or an automatic market-cap ranking.",
+    "One snapshot cannot establish a trend, depeg duration or historical peg stability.",
+    "Reported trading volume is not order-book liquidity or execution depth.",
+    "Reported circulating supply and market capitalization do not independently verify reserves.",
+    "An independent circulating-supply observation time is unknown.",
+    "A USD 1 price reference is not a redemption guarantee or solvency assessment.",
+    "Treasury context has a separate calendar date; its annualized rate is not stablecoin yield.",
+    "Freshness limits are configurable operational defaults, not financial risk grades or provider SLAs.",
+    "All generated material is draft; analyst interpretation and publication require human review."
+  ]
+}

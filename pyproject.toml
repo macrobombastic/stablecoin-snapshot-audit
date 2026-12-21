@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stablecoin-snapshot-audit"
+version = "0.2.0"
+description = "A source-backed stablecoin research pack with editable slides and reusable figures."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Diogo Campos"}]
+dependencies = ["matplotlib==3.11.2", "python-pptx==1.0.2"]
+
+[project.urls]
+Repository = "https://github.com/macrobombastic/stablecoin-snapshot-audit"
+Issues = "https://github.com/macrobombastic/stablecoin-snapshot-audit/issues"
+
+[project.scripts]
+stablecoin-snapshot = "stablecoin_snapshot.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stablecoin_snapshot"]
+
+[tool.uv]
+required-version = ">=0.9"

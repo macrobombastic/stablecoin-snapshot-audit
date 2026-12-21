@@ -1,0 +1,169 @@
+{
+  "status": {
+    "timestamp": "2026-01-05T12:00:00Z",
+    "error_code": 0,
+    "credit_count": 0
+  },
+  "data": [
+    {
+      "id": 825,
+      "symbol": "USDT",
+      "circulating_supply": 120000000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 1.0002,
+          "volume_24h": 42000000000,
+          "market_cap": 120024000000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 3408,
+      "symbol": "USDC",
+      "circulating_supply": 50000000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 0.9998,
+          "volume_24h": 7000000000,
+          "market_cap": 49990000000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 4943,
+      "symbol": "DAI",
+      "circulating_supply": 5000000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 0.999,
+          "volume_24h": 120000000,
+          "market_cap": 4995000000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 29470,
+      "symbol": "USDe",
+      "circulating_supply": 1000000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 1.0001,
+          "volume_24h": 10000000,
+          "market_cap": 1000100000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 34387,
+      "symbol": "RLUSD",
+      "circulating_supply": 1100000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 0.9999,
+          "volume_24h": 11000000,
+          "market_cap": 1099890000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 27772,
+      "symbol": "PYUSD",
+      "circulating_supply": 1200000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 1.0,
+          "volume_24h": 12000000,
+          "market_cap": 1200000000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 33793,
+      "symbol": "USDG",
+      "circulating_supply": 1300000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 0.9997,
+          "volume_24h": 13000000,
+          "market_cap": 1299610000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 26081,
+      "symbol": "FDUSD",
+      "circulating_supply": 1400000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 1.0003,
+          "volume_24h": 14000000,
+          "market_cap": 1400420000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 19891,
+      "symbol": "USDD",
+      "circulating_supply": 1500000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 0.9996,
+          "volume_24h": 15000000,
+          "market_cap": 1499400000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    },
+    {
+      "id": 36148,
+      "symbol": "USD1",
+      "circulating_supply": 1600000000,
+      "last_updated": "2026-01-05T11:59:58Z",
+      "quote": [
+        {
+          "id": 2781,
+          "symbol": "USD",
+          "price": 1.0004,
+          "volume_24h": 16000000,
+          "market_cap": 1600640000,
+          "last_updated": "2026-01-05T11:59:55Z"
+        }
+      ]
+    }
+  ]
+}

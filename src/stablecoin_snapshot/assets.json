@@ -1,0 +1,19 @@
+{
+  "catalog_version": "1.0.0",
+  "reviewed_on_utc": "2026-12-20",
+  "selection": "Curated USD-referenced assets; not an automatically ranked top ten.",
+  "identity_source": "CoinMarketCap API /v1/cryptocurrency/map",
+  "credit_source": "https://coinmarketcap.com/api/documentation/pro-api-reference/cryptocurrency/",
+  "assets": [
+    {"id": 825, "symbol": "USDT", "name": "Tether USDt", "slug": "tether"},
+    {"id": 3408, "symbol": "USDC", "name": "USDC", "slug": "usd-coin"},
+    {"id": 4943, "symbol": "DAI", "name": "Dai", "slug": "multi-collateral-dai"},
+    {"id": 29470, "symbol": "USDe", "name": "Ethena USDe", "slug": "ethena-usde"},
+    {"id": 34387, "symbol": "RLUSD", "name": "Ripple USD", "slug": "ripple-usd"},
+    {"id": 27772, "symbol": "PYUSD", "name": "PayPal USD", "slug": "paypal-usd"},
+    {"id": 33793, "symbol": "USDG", "name": "Global Dollar", "slug": "global-dollar-usdg"},
+    {"id": 26081, "symbol": "FDUSD", "name": "First Digital USD", "slug": "first-digital-usd"},
+    {"id": 19891, "symbol": "USDD", "name": "USDD", "slug": "usdd"},
+    {"id": 36148, "symbol": "USD1", "name": "World Liberty Financial USD", "slug": "usd1"}
+  ]
+}

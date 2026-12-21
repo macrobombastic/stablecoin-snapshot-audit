@@ -1,0 +1,52 @@
+{
+  "recorded_at_utc": "2026-12-20T13:36:45.545750Z",
+  "generation_mode": "built-in image_gen",
+  "purpose": "Product explanation; boards 01-04 preserve the earlier proposal. Board 05 reflects implemented local v1, with source/runtime verification recorded separately.",
+  "language": "English",
+  "prompts": "PROMPTS.md",
+  "images": [
+    {
+      "file": "01-product-overview.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5305b15cbad0bed774f32b89be0374bfa37f5870560925c4e047675d7627649a"
+    },
+    {
+      "file": "02-reading-the-numbers.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "254150df6d181e636d8d7a7051e0e4d71e89a556ea7b8d7c37146d718bac36c3"
+    },
+    {
+      "file": "03-technical-build.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "7faf1fea8bb2a7da8c3cf0de68c2cea66790e74b3550a01efc7067d1441b6406"
+    },
+    {
+      "file": "04-research-to-presentation.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "40da636243276afa9ead47ec274fea452a007393afcedd2661fe208573d8d5bd",
+      "scope": "Revision 2 workflow concept; proposed, not implemented."
+    },
+    {
+      "file": "05-local-v1-assembly.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f4c57cb347911a2d4a6e13f7e18053c137ca5047d98e1bb6070e8076494d4090",
+      "scope": "Implemented local-v1 assembly diagram; not proof of client adoption."
+    }
+  ],
+  "review": [
+    "Original two product boards inspected for legibility and proposal/synthetic status; technical and workflow boards reviewed separately below.",
+    "CoinMarketCap written in full.",
+    "USD 0.999 is 0.1 percent below the declared USD 1 reference.",
+    "Annual Treasury rate and price deviation remain separate measures and dates.",
+    "Technical board: one chosen input mode, shared validation/quality/export, CoinMarketCap-only key path, local outputs and explicit proposal status.",
+    "New workflow board inspected: readable English; CoinMarketCap in full; question/analysis/human review/three deliverables; one shared pack; visible proposal status; no real market values or automated-publication claim.",
+    "Board 05 inspected: readable English; CoinMarketCap in full; mutually exclusive fixture/live inputs; key only to CoinMarketCap; one shared pipeline and four artifact groups; human interpretation retained."
+  ],
+  "example_values": "Invented, not current market data.",
+  "updated_at_utc": "2026-12-20T14:58:04.507628Z"
+}

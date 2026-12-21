@@ -1,0 +1,194 @@
+{
+  "checked_at_utc": "2026-12-20T14:58:50.679509Z",
+  "status": "pass",
+  "python": "3.11.17",
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "source_revision": "sha256:21bb56720a95eaf39e5bcb0507b7157b5a76c01bdce4cd3db9922b5798a87a1e",
+  "product_tests": {
+    "count": 29,
+    "status": "pass",
+    "network": "offline",
+    "elapsed_seconds": 0.638
+  },
+  "fresh_source_setup": {
+    "seconds": 0.837,
+    "dependency_cache": "available locally",
+    "private_env_copied": false,
+    "command": "uv sync --frozen --python 3.11"
+  },
+  "network_disabled_fixture": {
+    "status": "complete",
+    "mode": "fixture",
+    "artifact_count": 12,
+    "warnings": 0,
+    "elapsed_seconds": 3.88,
+    "exit_code": 0
+  },
+  "live": {
+    "status": "complete",
+    "mode": "live",
+    "artifact_count": 12,
+    "warnings": 0,
+    "elapsed_seconds": 1.256,
+    "exit_code": 0,
+    "run_id": "live-20261220T145850Z-a5dc455f",
+    "output_directory": "out/delivery-live",
+    "reported_credit_count": 1,
+    "account_plan": "not_inferred",
+    "sources": [
+      {
+        "source": "CoinMarketCap API",
+        "endpoint": "https://pro-api.coinmarketcap.com/v3/cryptocurrency/quotes/latest",
+        "retrieved_at_utc": "2026-12-20T14:58:49.829288Z",
+        "input_loaded_at_utc": "2026-12-20T14:58:49.829288Z",
+        "response_sha256": "0f0870577c1a7a041e583a9943ea4039770eac98ee52a0e60bf10f2b1e2478c2",
+        "http_status": 200,
+        "attempts": 1,
+        "query_parameters": {
+          "id": "825,3408,4943",
+          "convert": "USD"
+        }
+      },
+      {
+        "source": "U.S. Treasury",
+        "endpoint": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+        "retrieved_at_utc": "2026-12-20T14:58:50.372115Z",
+        "input_loaded_at_utc": "2026-12-20T14:58:50.372115Z",
+        "response_sha256": "05e44a339ab8144002fe6830a92a74c064b850165defd0403ed2830d1d4ed413",
+        "http_status": 200,
+        "attempts": 1,
+        "query_parameters": {
+          "data": "daily_treasury_bill_rates",
+          "field_tdr_date_value_month": "202612"
+        }
+      }
+    ],
+    "query_parameters": {
+      "CoinMarketCap API": {
+        "id": "825,3408,4943",
+        "convert": "USD"
+      },
+      "U.S. Treasury": {
+        "requests": [
+          {
+            "data": "daily_treasury_bill_rates",
+            "field_tdr_date_value_month": "202612"
+          }
+        ],
+        "policy": "Current month and at most one previous-month fallback"
+      }
+    }
+  },
+  "onboarding_setup_fixture_live_seconds": 6.444,
+  "cold_first_fixture_seconds": 4.261,
+  "earlier_fresh_wheel_fixture_seconds": 3.775,
+  "fixture_examples": [
+    {
+      "scenario": "baseline",
+      "theme": "research-light",
+      "status": "complete",
+      "elapsed_seconds": 0.382,
+      "run_id": "fixture-20261220T145804Z-54006f7c"
+    },
+    {
+      "scenario": "baseline",
+      "theme": "print-mono",
+      "status": "complete",
+      "elapsed_seconds": 0.096,
+      "run_id": "fixture-20261220T145804Z-7baf0df9"
+    },
+    {
+      "scenario": "missing-stale",
+      "theme": "research-light",
+      "status": "partial",
+      "elapsed_seconds": 0.094,
+      "run_id": "fixture-20261220T145805Z-7a7ace11"
+    }
+  ],
+  "browser": {
+    "browser": "Chrome 159.0.8154.113",
+    "checks": [
+      {
+        "scenario": "research-light",
+        "page_errors": [],
+        "remote_requests": 0,
+        "missing_exports": [],
+        "desktop_body_overflow": false,
+        "mobile_body_overflow": false
+      },
+      {
+        "scenario": "print-mono",
+        "page_errors": [],
+        "remote_requests": 0,
+        "missing_exports": [],
+        "desktop_body_overflow": false,
+        "mobile_body_overflow": false
+      },
+      {
+        "scenario": "missing-stale",
+        "page_errors": [],
+        "remote_requests": 0,
+        "missing_exports": [],
+        "desktop_body_overflow": false,
+        "mobile_body_overflow": false
+      }
+    ]
+  },
+  "presentation_reader": {
+    "application": "LibreOffice",
+    "version": "26.8.3.1",
+    "import_export": "pass",
+    "slides": 5,
+    "native_chart_values_preserved": [
+      2,
+      -2,
+      -10
+    ],
+    "editable_table_preserved": true,
+    "signed_labels_checked_in_rendered_pdf": true,
+    "variants_inspected": [
+      "research-light",
+      "print-mono",
+      "missing-stale"
+    ],
+    "interactive_microsoft_powerpoint": "not_tested",
+    "keynote_automation": "attempt_stopped_not_counted"
+  },
+  "privacy": {
+    "key_storage": ".env; ignored; mode 0600",
+    "raw_live_data_published": false,
+    "public_fixtures": "independently synthetic",
+    "external_publication": false
+  },
+  "limitations": [
+    "Customer adoption and time savings unvalidated.",
+    "Actual account plan and real-data redistribution rights not inferred.",
+    "Windows launchers and other OS/runtime combinations untested.",
+    "No remote GitHub CI execution claimed."
+  ],
+  "demo": {
+    "status": "pass",
+    "player_page_errors": [],
+    "replayed_actual_verification_output": true,
+    "previews_updated": true
+  },
+  "privacy_scan": {
+    "status": "pass",
+    "public_files_scanned": 106,
+    "credential_value_matches": [],
+    "private_archive_paths": [],
+    "key_file_mode": "0600",
+    "public_examples": "synthetic only"
+  },
+  "foundation_tests": {
+    "count": 13,
+    "status": "pass"
+  },
+  "final_wheel_source_revision_matches": true,
+  "packaging": {
+    "source_distribution": "built and inspected",
+    "wheel": "built, installed outside source checkout and executed",
+    "standalone_document_links": "no cross-workspace dependencies",
+    "external_publication": false
+  }
+}

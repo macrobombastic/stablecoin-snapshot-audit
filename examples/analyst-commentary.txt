@@ -1,0 +1,5 @@
+Synthetic worked example — author commentary, not a market conclusion.
+
+The three invented quotes illustrate why a presentation should retain its reference price, unit and observation time. The signed price gaps describe this example snapshot only. They do not measure reserve coverage, redemption capacity or historical stability.
+
+Before using a live pack for a research note, inspect the source dates and quality details, confirm that the selected universe answers the question, and add any further evidence needed for the argument. The separate Treasury quote supplies dated macro context; it is not a return earned by these tokens.

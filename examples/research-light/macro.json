@@ -1,0 +1,28 @@
+{
+  "source": "U.S. Treasury",
+  "measure": "13-week Treasury bill coupon-equivalent yield",
+  "source_endpoint": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+  "source_query_parameters": {
+    "data": "daily_treasury_bill_rates",
+    "field_tdr_date_value_month": "202601"
+  },
+  "maturity": "13 weeks",
+  "unit": "percent per year (annualized coupon-equivalent)",
+  "source_field": "ROUND_B1_YIELD_13WK_2",
+  "source_date_field": "QUOTE_DATE",
+  "observation_date": "2026-01-02",
+  "observed_at_utc": null,
+  "yield_pct_pa": "4.00",
+  "retrieved_at_utc": null,
+  "input_loaded_at_utc": "2026-12-20T23:55:22.970578Z",
+  "age_calendar_days": 3,
+  "role": "Separate macro context; not stablecoin yield or a comparable realized return.",
+  "quality_flags": [
+    "macro_time_unknown"
+  ],
+  "quality_status": "complete",
+  "run_id": "fixture-20261220T235522Z-5008f7a5",
+  "mode": "fixture",
+  "data_kind": "synthetic",
+  "generated_at_utc": "2026-12-20T23:55:22.971342Z"
+}

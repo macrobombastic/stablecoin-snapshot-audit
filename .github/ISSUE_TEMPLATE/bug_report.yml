@@ -1,0 +1,20 @@
+name: Reproducible bug
+description: Report a failure using synthetic or sanitized inputs.
+body:
+  - type: markdown
+    attributes:
+      value: Do not include API keys, .env files, private client information or unlicensed live data. Try fixture mode first.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Command and reproduction steps
+      description: Include version, Python version and operating system. Remove credentials and private paths.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed behavior
+      description: Include the exit code and sanitized error, if relevant.
+    validations:
+      required: true

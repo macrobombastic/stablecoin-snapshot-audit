@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-21T00:10:17.562317Z",
+  "mode": "synthetic fixture only",
+  "run_id": "fixture-20261220T235522Z-5008f7a5",
+  "layout": "Original HTML/CSS; screenshots of actual outputs; no numeric edits",
+  "browser": "Chrome 159.0.8154.113",
+  "presentation_reader": "LibreOffice 26.8.3.1",
+  "inputs": {
+    "examples/research-light/report.html": "9b0bf2127c2931fa1e881c0325f60088f34ac3eb2368eb2e22c3d6f6679b7f99",
+    "examples/research-light/snapshot.svg": "bc5422dff6febdf97d55f0ae5b3e53061963929d2ad50c18b251c3fd774e42c6",
+    "examples/research-light/presentation.pptx": "b651b2dd5d0863ea00c70852a69d702f55562703a2a53ed02cb6299bf9f760e3",
+    "examples/previews/research-light.png": "8de53a34a287c3e8626af8d7cf23bdd3034cb8889c4734bb2175427a799be8c6",
+    "docs/assets/output-overview.html": "2baf59be6ea07e3ef87cba0a767b9b27f73562428e7ece6a33a82b1a34d1ccf0",
+    "docs/assets/social-preview.html": "d9ceac25612d388ea2dadb2e8fc9db1607c83cc4db92c9fc4454e492e431b5fa"
+  },
+  "outputs": {
+    "output-overview.png": {
+      "sha256": "eff5c9887e61e728f8bd1768d7d8e52a33f718d8bff4697d585c771d079e7613",
+      "bytes": 253822,
+      "dimensions": [
+        1440,
+        930
+      ]
+    },
+    "social-preview.png": {
+      "sha256": "aba4c91472fda5ca7360810dda34fb184cc63f583d785b02229fd9188dde233f",
+      "bytes": 74463,
+      "dimensions": [
+        1280,
+        640
+      ]
+    },
+    "slide-preview.png": {
+      "sha256": "86f6bbbf4e1404f890a9feae89fe10befcc6fe7ccb7cea56d3df710a09bb5677",
+      "bytes": 81423,
+      "dimensions": [
+        1441,
+        810
+      ]
+    }
+  }
+}

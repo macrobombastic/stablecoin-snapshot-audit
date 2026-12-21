@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.1.0",
+  "methodology_version": "1.1.0",
+  "template_version": "1.1.0",
+  "tool_version": "0.2.0",
+  "run_id": "fixture-20261220T235523Z-ee1ff669",
+  "mode": "fixture",
+  "data_kind": "synthetic",
+  "draft_status": "draft",
+  "generated_at_utc": "2026-12-20T23:55:23.732304Z",
+  "evaluation_as_of_utc": "2026-01-05T12:00:00Z",
+  "scenario": "missing-stale",
+  "theme": "research-light",
+  "question": "What do these USD-referenced assets show at this snapshot, and what needs checking before reuse?",
+  "selected_symbols": [
+    "USDT",
+    "USDC",
+    "DAI",
+    "USDe",
+    "RLUSD",
+    "PYUSD",
+    "USDG",
+    "FDUSD",
+    "USDD",
+    "USD1"
+  ],
+  "source_revision": "sha256:2655f8ed63d3c877d5e25db4222d1b024143d8267cce89c40c8bc953e0b7c7fb",
+  "asset_universe": [
+    {
+      "coinmarketcap_id": 825,
+      "symbol": "USDT"
+    },
+    {
+      "coinmarketcap_id": 3408,
+      "symbol": "USDC"
+    },
+    {
+      "coinmarketcap_id": 4943,
+      "symbol": "DAI"
+    },
+    {
+      "coinmarketcap_id": 29470,
+      "symbol": "USDe"
+    },
+    {
+      "coinmarketcap_id": 34387,
+      "symbol": "RLUSD"
+    },
+    {
+      "coinmarketcap_id": 27772,
+      "symbol": "PYUSD"
+    },
+    {
+      "coinmarketcap_id": 33793,
+      "symbol": "USDG"
+    },
+    {
+      "coinmarketcap_id": 26081,
+      "symbol": "FDUSD"
+    },
+    {
+      "coinmarketcap_id": 19891,
+      "symbol": "USDD"
+    },
+    {
+      "coinmarketcap_id": 36148,
+      "symbol": "USD1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CoinMarketCap API",
+      "endpoint": "https://pro-api.coinmarketcap.com/v3/cryptocurrency/quotes/latest",
+      "retrieved_at_utc": null,
+      "input_loaded_at_utc": "2026-12-20T23:55:23.732053Z",
+      "response_sha256": "23e9d999cf318fcfb266dde11fdff99665d75256f9131753115908676daeaa7c",
+      "http_status": null,
+      "attempts": 0,
+      "query_parameters": {
+        "id": "825,3408,4943,29470,34387,27772,33793,26081,19891,36148",
+        "convert": "USD"
+      }
+    },
+    {
+      "source": "U.S. Treasury",
+      "endpoint": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+      "retrieved_at_utc": null,
+      "input_loaded_at_utc": "2026-12-20T23:55:23.732053Z",
+      "response_sha256": "23bcee344bb5948c11302626ff66b54bcf90436bd5865e4bad9a009c368c7cbb",
+      "http_status": null,
+      "attempts": 0,
+      "query_parameters": {
+        "data": "daily_treasury_bill_rates",
+        "field_tdr_date_value_month": "202601"
+      }
+    }
+  ],
+  "coinmarketcap": {
+    "credit_count": 0,
+    "provider_response_at_utc": "2026-01-05T12:00:00Z",
+    "expected_credits_per_attempt": 1,
+    "reported_credits_are_synthetic": true
+  },
+  "query_parameters": {
+    "CoinMarketCap API": {
+      "id": "825,3408,4943,29470,34387,27772,33793,26081,19891,36148",
+      "convert": "USD"
+    },
+    "U.S. Treasury": {
+      "requests": [
+        {
+          "data": "daily_treasury_bill_rates",
+          "field_tdr_date_value_month": "202601"
+        }
+      ],
+      "policy": "Current month and at most one previous-month fallback"
+    }
+  },
+  "serialization": {
+    "json_financial_quantities": "decimal strings",
+    "csv_null": "empty field",
+    "json_null": null,
+    "numeric_input_bounds": "Nonnegative market quantities; positive price; at most 38 significant digits and adjusted exponent in [-30, 30]. Derived deviation uses decimal precision 80.",
+    "display_rounding": "ROUND_HALF_UP; USD quotes 6 decimals, deviation/rates 2 decimals; raw decimal values retained",
+    "csv_quality_flags": "semicolon separated",
+    "macro_date": "calendar date, not exact UTC publication time"
+  },
+  "freshness_rules": {
+    "stale_seconds": 300,
+    "future_tolerance_seconds": 60,
+    "macro_stale_days": 7
+  },
+  "field_definitions": {
+    "coinmarketcap_id": {
+      "unit": "integer",
+      "definition": "Stable numeric asset identity in the CoinMarketCap namespace."
+    },
+    "price_usd": {
+      "unit": "USD/token",
+      "window": "source quote instant",
+      "definition": "Reported USD quote, not an executable price or redemption promise."
+    },
+    "circulating_supply_tokens": {
+      "unit": "tokens",
+      "window": "independent observation time unknown",
+      "definition": "Reported circulating units; not independently verified reserves."
+    },
+    "volume_24h_usd": {
+      "unit": "USD",
+      "window": "rolling 24 hours as reported at quote time",
+      "definition": "Reported trading volume, not market depth or payments activity."
+    },
+    "market_cap_usd": {
+      "unit": "USD",
+      "window": "provider quote record",
+      "definition": "Provider-reported circulating market capitalization, not a reserve audit."
+    },
+    "peg_deviation_bps": {
+      "unit": "basis points",
+      "formula": "(price_usd / reference_peg_usd - 1) * 10000",
+      "definition": "Signed price deviation from an explicit USD 1 reference; null for missing/invalid price or unusable quote time."
+    },
+    "reference_peg_usd": {
+      "unit": "USD/token",
+      "definition": "Fixed analytical reference of 1, not a contractual redemption value."
+    },
+    "quote_observed_at_utc": {
+      "unit": "ISO 8601 UTC",
+      "definition": "The USD quote's last_updated, normalized from a timezone-aware source timestamp."
+    },
+    "asset_record_updated_at_utc": {
+      "unit": "ISO 8601 UTC",
+      "definition": "The asset record's last_updated; not an independent supply measurement."
+    },
+    "retrieved_at_utc": {
+      "unit": "ISO 8601 UTC or null",
+      "definition": "Actual successful live response receipt; null for offline fixtures."
+    },
+    "input_loaded_at_utc": {
+      "unit": "ISO 8601 UTC",
+      "definition": "Actual input receipt/load time, distinct from source observation and fixture evaluation."
+    },
+    "yield_pct_pa": {
+      "unit": "percent per year",
+      "window": "Treasury observation calendar date",
+      "definition": "13-week bill annualized coupon-equivalent yield, not the bank-discount measure."
+    }
+  },
+  "limitations": [
+    "The selected universe is not complete stablecoin-market coverage or an automatic market-cap ranking.",
+    "One snapshot cannot establish a trend, depeg duration or historical peg stability.",
+    "Reported trading volume is not order-book liquidity or execution depth.",
+    "Reported circulating supply and market capitalization do not independently verify reserves.",
+    "An independent circulating-supply observation time is unknown.",
+    "A USD 1 price reference is not a redemption guarantee or solvency assessment.",
+    "Treasury context has a separate calendar date; its annualized rate is not stablecoin yield.",
+    "Freshness limits are configurable operational defaults, not financial risk grades or provider SLAs.",
+    "All generated material is draft; analyst interpretation and publication require human review."
+  ],
+  "renderer_versions": {
+    "matplotlib": "3.11.2",
+    "python-pptx": "1.0.2"
+  },
+  "artifact_fingerprints_exclude": "manifest.json itself to avoid a circular fingerprint",
+  "artifacts": {
+    "article.md": "78fa8c6922afe183016c7795f8f9ef61d58da93f61f3d738ab5e793c807c59ff",
+    "findings.json": "abf37dcac3bff00ccd97c4c7ed6f12eda87e6e917ae02f7eef8936ac074a3920",
+    "macro.json": "a835920a1c3523e2066a06f5cdcee5ed1e93b0a069c736638bf55277e83b8692",
+    "presentation.pptx": "04d0bcb7e6cb05b94231acdfae1f3e439e0f2e48dbadf12b826c6f7c7543398b",
+    "quality.json": "864a629320e2ff6ae861877da465339e5a76a1c8b8106a87901ca7f2c807186c",
+    "report.html": "5640f9d4286bd8a961f4b34c703637c40cccefc390322e967f91ab3f1e090c96",
+    "report.md": "37f13b61dacdd65fa6b3c83ac021dba8fbc539901e81b186268b9aee409c8981",
+    "snapshot.csv": "18030f08a9de1a2349fd65344fdfa7410c530f85f190d9ae5e8125c5ac8bcd0c",
+    "snapshot.json": "ddef5774cc920b74bed8a52c148d6b1f8579b41eca5968c262f7b381b52c8c16",
+    "snapshot.png": "e55674f058a1e5f1ef364487a5ce0ac62f06c360c0c6aebd5629c7581a398500",
+    "snapshot.svg": "96e9d6d8570ffc9e638e8d880d2d52b25473871cbdf70d58000de48745d39487"
+  }
+}
