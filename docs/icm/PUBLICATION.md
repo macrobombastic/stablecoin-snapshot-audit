@@ -27,3 +27,10 @@ The [social-preview image](../assets/social-preview.png) is public and ready for
 ## Limits retained
 
 The earlier [local validation](VALIDATION.md) keeps the original live receipts and source revisions. This publication check did not make another live data request. Bank deployment policy, Windows runtime, Microsoft PowerPoint UI behavior, customer adoption and live-data redistribution rights remain unverified. Only original code/themes and independently synthetic examples were published.
+
+
+## Usability patch v0.2.1 — 2026-12-21 UTC
+
+The [v0.2.1 release](https://github.com/macrobombastic/stablecoin-snapshot-audit/releases/tag/v0.2.1) identifies commit a6552de695e9d2ac5e2ac9094d9eb5ce003f08f1. Its [offline CI run](https://github.com/macrobombastic/stablecoin-snapshot-audit/actions/runs/50774418041) passed all 41 tests and generated the key-free pack. The release includes the verified source ZIP, wheel, source distribution and SHA256SUMS; all four remote sizes/digests match local files. The wheel independently ran --sample from its packaged sources and produced twelve verified artifacts.
+
+Terminal-aware summaries, explicit --json/--human, the --sample alias and clean native axis ticks are public. Synthetic examples and static previews were regenerated and verified. Live observations and credentials remain outside source and release archives. Timing observations and scope are documented in [measurements](../MEASUREMENTS.md). The v0.2.0 tag/release was not moved or replaced.
