@@ -1,0 +1,17 @@
+Edit the attached existing GitHub social preview. Create the FINAL polished production cover for macrobombastic/stablecoin-snapshot-audit. Exact canvas 1280 by 640 pixels, landscape 2:1, opaque. Keep the two-column composition and footer while making all these changes. Institutional fintech aesthetic, crisp typography and a perfectly readable accurate chart; no invented UI, no extra branding.
+
+BACKGROUND: Smooth vertical atmospheric gradient, deep obsidian #070912 at the top through #0B0F22 at mid-height, into #26346E and a subtle periwinkle #5A6FD6 glow at the bottom. Keep the top deep and clean, softly luminous lower portion. Primary text pure #FFFFFF, secondary #C7D2EE.
+
+LEFT COLUMN: generous padding. Kicker exactly "OPEN SOURCE · RESEARCH WORKFLOW". Large bold sans-serif, tight tracking, two-line title exactly "Stablecoin" / "Snapshot Audit". Subtitle exactly "One CoinMarketCap API call. HTML brief, 5 editable slides and auditable data" wrapped into 3–4 clean lines. Three clean pill badges exactly "HTML", "PowerPoint", "CSV / JSON" with translucent white borders rgba(255,255,255,0.2). No other copy.
+
+RIGHT CARD: crisp pure-white #FFFFFF card with rounded corners and a soft shadow. Header exactly "Price deviation from $1.00 (bps)" with a subtle small badge exactly "1 API credit". Remove the green Synthetic example label entirely. Remove all microscopic quote tables and all timestamp walls. Show ONLY seven assets, in this top-to-bottom order, with large bold dark labels: USDT, USDC, DAI, USDe, RLUSD, PYUSD, USDG. A clear signed horizontal bar chart with vibrant cobalt #1E40FF bars and a visible thin vertical ZERO reference line. Accurately encode these exact fixture values in basis points, using a common linear scale:
+USDT +2 (bar RIGHT of zero);
+USDC -2 (bar LEFT of zero);
+DAI -10 (longest bar, LEFT of zero);
+USDe +1 (short bar RIGHT of zero);
+RLUSD -1 (short bar LEFT of zero);
+PYUSD 0 (no fabricated nonzero bar, a dot at zero is fine);
+USDG -3 (bar LEFT of zero).
+The -10 bar must be 5 times the length of the -2 and +2 bars. All bars are cobalt, including negative bars. Bold asset labels and legible numeric end labels. No visible right-side table. Prefer sparse ticks -10, -5, 0, +5 if axis ticks are included. Keep labels large enough for a small X/LinkedIn link preview. At the very bottom INSIDE the white card, a single discreet footnote "Sample snapshot · synthetic data". This footnote replaces the former header label and the timestamp clutter.
+
+FOOTER: one clean divider line. Left exactly "Powered by the CoinMarketCap API". Right exactly "macrobombastic / stablecoin-snapshot-audit". High contrast pure white or cool-grey against the bottom glow. Keep every element comfortably inside the canvas. No additional imagery, no logos, no gradients inside the chart bars, no green text, no decorative widgets. Preserve exact English spelling and capitalization of CoinMarketCap. Deliver just this complete cover, not a mockup in a device or a sheet of variants.

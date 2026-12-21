@@ -1,0 +1,47 @@
+{
+  "mode": "fixture",
+  "data_kind": "synthetic",
+  "source": "Independently invented fixture; CoinMarketCap API used only in live mode",
+  "source_path": "examples/research-light/snapshot.json",
+  "run_id": "fixture-20261220T235522Z-5008f7a5",
+  "reference_price_usd": "1.00",
+  "unit": "basis_points",
+  "selection": "First seven reviewed assets in the default curated catalog, not a market-cap ranking",
+  "records": [
+    {
+      "symbol": "USDT",
+      "peg_deviation_bps": "2.0000",
+      "quote_observed_at_utc": "2026-01-05T11:59:55Z"
+    },
+    {
+      "symbol": "USDC",
+      "peg_deviation_bps": "-2.0000",
+      "quote_observed_at_utc": "2026-01-05T11:59:55Z"
+    },
+    {
+      "symbol": "DAI",
+      "peg_deviation_bps": "-10.000",
+      "quote_observed_at_utc": "2026-01-05T11:59:55Z"
+    },
+    {
+      "symbol": "USDe",
+      "peg_deviation_bps": "1.0000",
+      "quote_observed_at_utc": "2026-01-05T11:59:55Z"
+    },
+    {
+      "symbol": "RLUSD",
+      "peg_deviation_bps": "-1.0000",
+      "quote_observed_at_utc": "2026-01-05T11:59:55Z"
+    },
+    {
+      "symbol": "PYUSD",
+      "peg_deviation_bps": "0.0",
+      "quote_observed_at_utc": "2026-01-05T11:59:55Z"
+    },
+    {
+      "symbol": "USDG",
+      "peg_deviation_bps": "-3.0000",
+      "quote_observed_at_utc": "2026-01-05T11:59:55Z"
+    }
+  ]
+}

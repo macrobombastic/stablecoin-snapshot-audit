@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="314" viewBox="0 0 556 314" role="img" aria-labelledby="title desc">
+<title id="title">Price deviation from $1.00 in basis points</title>
+<desc id="desc">Synthetic sample: USDT +2, USDC -2, DAI -10, USDe +1, RLUSD -1, PYUSD 0, USDG -3 basis points. Negative deviations extend left of zero.</desc>
+<rect width="556" height="314" fill="#FFFFFF"/>
+<line x1="382" x2="382" y1="10" y2="284" stroke="#B6C2DB" stroke-width="1.5"/>
+<text x="12" y="35" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#14213B">USDT</text>
+<rect x="382" y="17" width="53.20000" height="23" rx="3" fill="#1E40FF"/>
+<text x="445.20000" y="34" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#14213B">+2</text>
+<text x="12" y="75" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#14213B">USDC</text>
+<rect x="328.80000" y="57" width="53.20000" height="23" rx="3" fill="#1E40FF"/>
+<text x="318.80000" y="74" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#14213B">-2</text>
+<text x="12" y="115" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#14213B">DAI</text>
+<rect x="116.0000" y="97" width="266.0000" height="23" rx="3" fill="#1E40FF"/>
+<text x="106.0000" y="114" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#14213B">-10</text>
+<text x="12" y="155" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#14213B">USDe</text>
+<rect x="382" y="137" width="26.60000" height="23" rx="3" fill="#1E40FF"/>
+<text x="418.60000" y="154" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#14213B">+1</text>
+<text x="12" y="195" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#14213B">RLUSD</text>
+<rect x="355.40000" y="177" width="26.60000" height="23" rx="3" fill="#1E40FF"/>
+<text x="345.40000" y="194" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#14213B">-1</text>
+<text x="12" y="235" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#14213B">PYUSD</text>
+<circle cx="382" cy="228" r="3.5" fill="#1E40FF"/>
+<text x="392.00" y="234" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#14213B">0</text>
+<text x="12" y="275" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#14213B">USDG</text>
+<rect x="302.20000" y="257" width="79.80000" height="23" rx="3" fill="#1E40FF"/>
+<text x="292.20000" y="274" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#14213B">-3</text>
+<text x="116.0" y="309" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#66728C">-10</text>
+<text x="249.0" y="309" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#66728C">-5</text>
+<text x="382.0" y="309" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#66728C">+0</text>
+<text x="515.0" y="309" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#66728C">+5</text>
+</svg>
