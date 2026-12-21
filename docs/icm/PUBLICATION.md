@@ -18,7 +18,9 @@ The published GitHub README rendered at desktop and mobile widths. All included 
 
 ## Release and visual assets
 
-Version: 0.2.0. The [release notes](../launch/RELEASE_NOTES.md) describe scope and reproduction. Published releases and downloadable assets are listed on the [repository Releases page](https://github.com/macrobombastic/stablecoin-snapshot-audit/releases). Build archives are kept outside the Git source tree; no live observations or credentials are release inputs.
+The public [v0.2.0 release](https://github.com/macrobombastic/stablecoin-snapshot-audit/releases/tag/v0.2.0) was published on 2026-12-21 UTC. The annotated tag identifies commit 1476f3cb51ef2187d4367b0d23715d668075b3a9, whose [main-branch CI run](https://github.com/macrobombastic/stablecoin-snapshot-audit/actions/runs/50700294511) passed. The [release notes](../launch/RELEASE_NOTES.md) describe scope and reproduction.
+
+Four assets were uploaded and their GitHub-reported sizes/digests match the verified local candidates: source ZIP, Python wheel, source distribution and SHA256SUMS. The wheel's packaged fixture was executed independently of the source checkout for RLUSD/PYUSD/USDG/USDe and produced twelve artifacts. Build archives remain outside the Git source tree; no live observations or credentials are release inputs. The release tag is retained on its tested source commit; subsequent publication-record edits do not move it.
 
 The [social-preview image](../assets/social-preview.png) is public and ready for upload. Setting it as GitHub's social preview is a separate repository-settings operation and has not been performed through the available API/CLI commands. Committing the image does not activate that setting. README images are already visible.
 

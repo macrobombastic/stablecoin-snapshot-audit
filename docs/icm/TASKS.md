@@ -42,4 +42,5 @@ Current owner instruction: publish the reviewed standalone repository under macr
 - [x] Prepare actual synthetic output previews and an original static GitHub social-preview image; keep video work stopped.
 - [x] Keep Diogo Campos as the sole named author/maintainer; add reproducible feedback templates without a contributor roster.
 - [x] Verify the plugin connection identifies macrobombastic and the GitHub App is installed on that account. The separate GitHub CLI authorization is required for repository/release creation unavailable in the plugin.
-- [ ] Publish the authorized standalone repository, verify remote CI and upload the reviewed social preview. Record actual remote outcomes rather than assuming success.
+- [x] Publish the authorized standalone repository and v0.2.0 release; verify remote CI, fresh public checkout, sole-account attribution and all four release assets. See [publication](PUBLICATION.md).
+- [ ] Apply the prepared image as GitHub's Social preview through repository settings; available API/CLI commands do not expose this upload. README images are already public and verified.
