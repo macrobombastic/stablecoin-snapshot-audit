@@ -13,6 +13,7 @@
 | Inspect scope, design and execution | [Specification](icm/SPEC.md), [architecture](icm/ARCHITECTURE.md), [validation](icm/VALIDATION.md) |
 | Review report, slide and article layouts | [Templates](templates/README.md) |
 | Prepare the first release and social launch | [Launch pack](launch/README.md) |
+| Check actual public-repository verification | [Publication record](icm/PUBLICATION.md) |
 | Inspect static GitHub visuals and their sources | [Repository assets](assets/README.md) |
 | Review repository presentation references | [Crypto repository comparison](research/repository-presentation-2026-12-21.md) |
 

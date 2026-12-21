@@ -2,7 +2,7 @@
 
 One CoinMarketCap API call → an HTML research brief, five editable PowerPoint slides, reusable charts, and auditable CSV/JSON in seconds.
 
-[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-2459D3)](pyproject.toml) [![License: MIT](https://img.shields.io/badge/License-MIT-147D76)](LICENSE)
+[![Checks](https://github.com/macrobombastic/stablecoin-snapshot-audit/actions/workflows/checks.yml/badge.svg)](https://github.com/macrobombastic/stablecoin-snapshot-audit/actions/workflows/checks.yml) [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-2459D3)](pyproject.toml) [![License: MIT](https://img.shields.io/badge/License-MIT-147D76)](LICENSE)
 
 [Quickstart](#quickstart--fixture-and-live) · [Sample output](#sample-output) · [Methodology](docs/METHODOLOGY.md) · [Documentation](docs/README.md)
 

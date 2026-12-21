@@ -1,6 +1,6 @@
 # Publish under macrobombastic
 
-Publication owner and sole named code author/maintainer: **Diogo Campos (@macrobombastic)**. The owner will publish the repository; these instructions do not create a repository, commit or release.
+Publication owner and sole named code author/maintainer: **Diogo Campos (@macrobombastic)**. The owner explicitly authorized public GitHub publication on 2026-12-21 UTC. These instructions describe the process; the [publication record](../icm/PUBLICATION.md) distinguishes actual remote verification from preparation.
 
 ## Repository boundary
 

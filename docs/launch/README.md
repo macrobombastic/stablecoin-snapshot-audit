@@ -1,8 +1,8 @@
 # First public launch — v0.2.0
 
-Status: prepared launch material, not published. Diogo Campos owns the GitHub publication and account posts. Repository target: `macrobombastic/stablecoin-snapshot-audit`.
+Status: the owner authorized publication and the [source repository](https://github.com/macrobombastic/stablecoin-snapshot-audit) is public. Social/internal copy remains unpublished. Diogo Campos owns the repository and account posts. See the [publication record](../icm/PUBLICATION.md) for executed checks.
 
-Owner update: video production is stopped. Existing video notes are retained as inactive drafts; do not capture, animate or render a video unless the owner explicitly resumes that work. The next priority is connecting the intended GitHub account.
+Owner update: video production is deferred. Existing video notes remain inactive drafts; do not capture, animate or render a video unless the owner explicitly resumes that work. The intended GitHub account has been verified as macrobombastic.
 
 The first proof is a usable open-source workflow: select reviewed stablecoin identities, generate one source-backed research pack, then reuse it in a report, presentation or spreadsheet. The launch should make that result visible and let a developer reproduce it immediately.
 
@@ -20,7 +20,7 @@ The first proof is a usable open-source workflow: select reviewed stablecoin ide
 2. Create the v0.2.0 tag/release and attach the reviewed artifacts. Confirm every public link before posting.
 3. Keep the social and internal copy as drafts for the owner. Video production and video-based publication steps are paused.
 
-No exact publication time or calendar date is invented here. The owner chooses the launch day this week. No automation, outbound message, external release or social post was created by this preparation.
+The source publication was authorized on 2026-12-21 UTC. No social/internal publication time is scheduled. No outbound message or social post was sent by this preparation; video work remains deferred.
 
 ## The first feedback question
 
